@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you refer to this preprint, please cite the manuscript using the preferred citation."
+title: "Bieri's Conjecture on Groups of Homological Dimension One"
+authors:
+  - family-names: Ignatev
+    given-names: Egor
+version: "1.0"
+date-released: 2026-12-18
+url: "https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/"
+repository: "https://github.com/egorignatev/bieri-conjecture-homological-dimension-one"
+abstract: >-
+  We propose a proof of Bieri’s conjecture that every group of integral homological dimension one is locally free. The main step is a finite approximation theorem. If F is free of finite rank, N is normal in F and F/N is torsion-free, then F/[N,N] is locally embeddable into finite groups. We construct the approximations by lifting commuting permutations associated to edges of the Cayley graph of F/N. Flatness of the augmentation ideal then gives approximations by torsion-free virtually abelian groups. A triangular matrix argument proves projectivity.
+keywords:
+  - "Bieri's conjecture"
+  - homological dimension one
+  - locally free groups
+  - augmentation ideal
+  - Fox derivatives
+  - LEF groups
+preferred-citation:
+  type: unpublished
+  title: "Bieri's Conjecture on Groups of Homological Dimension One"
+  authors:
+    - family-names: Ignatev
+      given-names: Egor
+  year: 2026
+  url: "https://github.com/egorignatev/bieri-conjecture-homological-dimension-one/releases/tag/v1.0"
