@@ -6,7 +6,7 @@
 **Status:** Research preprint presenting a proposed proof; not peer-reviewed.  
 **MSC 2020:** Primary 20J05; secondary 20E05, 20C07, 20F05.
 
-[**Read the proposed proof of Bieri’s conjecture (PDF)**](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/bieri-conjecture.pdf) · [Version 1.0 release](https://github.com/egorignatev/bieri-conjecture-homological-dimension-one/releases/tag/v1.0) · [Paper landing page](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/) · [Citation metadata](CITATION.cff) · [SHA-256 checksum](SHA256SUMS)
+[**Read the proposed proof of Bieri’s conjecture (PDF)**](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/bieri-conjecture.pdf) · [Version 1.0 release](https://github.com/egorignatev/bieri-conjecture-homological-dimension-one/releases/tag/v1.0) · [Paper landing page](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/) · [По-русски](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/ru/) · [Citation metadata](CITATION.cff) · [SHA-256 checksum](SHA256SUMS)
 
 ## Abstract
 
@@ -32,7 +32,11 @@ On 18 December 2026, Egor Ignatev publicly released a preprint proposing a proof
 
 For background and equivalent formulations, see Ioannis Emmanouil, [*Groups of Homological Dimension One*](https://doi.org/10.1017/9781316771327.003) (2017).
 
-**Кратко по-русски:** 18 декабря 2026 года Егор Игнатьев опубликовал препринт с предполагаемым доказательством гипотезы Бьери о локальной свободности групп целочисленной гомологической размерности один. Независимая проверка доказательства ещё не завершена.
+## Гипотеза Бьери о группах гомологической размерности один
+
+18 декабря 2026 года Егор Игнатьев опубликовал препринт с предполагаемым доказательством гипотезы Бьери о локальной свободности групп целочисленной гомологической размерности один. Для конечно порождённых групп вопрос состоит в том, свободна ли каждая такая группа гомологической размерности один над ℤ. Независимая проверка доказательства ещё не завершена.
+
+[Формулировка и схема доказательства на русском языке](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/ru/) · [Препринт на английском языке (PDF)](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/bieri-conjecture.pdf)
 
 ## How to cite
 
