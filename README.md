@@ -6,7 +6,7 @@
 **Status:** Research preprint presenting a proposed proof; not peer-reviewed.  
 **MSC 2020:** Primary 20J05; secondary 20E05, 20C07, 20F05.
 
-[**Read the full manuscript (PDF)**](bieri-conjecture.pdf) · [Version 1.0 release](https://github.com/egorignatev/bieri-conjecture-homological-dimension-one/releases/tag/v1.0) · [Paper landing page](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/) · [Citation metadata](CITATION.cff) · [SHA-256 checksum](SHA256SUMS)
+[**Read the proposed proof of Bieri’s conjecture (PDF)**](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/bieri-conjecture.pdf) · [Version 1.0 release](https://github.com/egorignatev/bieri-conjecture-homological-dimension-one/releases/tag/v1.0) · [Paper landing page](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/) · [Citation metadata](CITATION.cff) · [SHA-256 checksum](SHA256SUMS)
 
 ## Abstract
 
@@ -25,6 +25,14 @@ These are the statements claimed in the manuscript, not a report of independent 
 ## Relation to the open problem
 
 The paper addresses Bieri's question on groups of homological dimension one: whether every finitely generated group of integral homological dimension one is free. The introduction explains how this question is related to the Stallings–Swan theorem, the Atiyah conjecture, and prior results on locally indicable and residually nilpotent groups.
+
+## Status of Bieri's conjecture: December 2026 preprint
+
+On 18 December 2026, Egor Ignatev publicly released a preprint proposing a proof of Robert Bieri's conjecture on groups of homological dimension one. This is a claimed solution, not an independently verified or peer-reviewed result. The full argument and bibliographic record are available from the [academic landing page](https://egorignatev.github.io/bieri-conjecture-homological-dimension-one/) and the [original v1.0 release](https://github.com/egorignatev/bieri-conjecture-homological-dimension-one/releases/tag/v1.0).
+
+For background and equivalent formulations, see Ioannis Emmanouil, [*Groups of Homological Dimension One*](https://doi.org/10.1017/9781316771327.003) (2017).
+
+**Кратко по-русски:** 18 декабря 2026 года Егор Игнатьев опубликовал препринт с предполагаемым доказательством гипотезы Бьери о локальной свободности групп целочисленной гомологической размерности один. Независимая проверка доказательства ещё не завершена.
 
 ## How to cite
 
